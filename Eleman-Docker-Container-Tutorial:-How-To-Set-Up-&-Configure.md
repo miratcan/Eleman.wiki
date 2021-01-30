@@ -69,4 +69,11 @@ The API key is being hidden by default for some security reasons. Click inside t
 
 ![](img/duplicate-base-4.png)
 
+**Step 5:** Click the triangle
+
+![](img/duplicate-base-5.png)
+![](img/duplicate-base-6.png)
+
+
+
 ### 4. Get your Airtable Base Id
