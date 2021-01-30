@@ -2,21 +2,10 @@
 
 To make this document understandable for a wide spectrum of users, I find it useful to go over some concepts:
 
-### Airtable
-
-Service that allows it's users to create and manage databases with the familiarity of spreadsheets.
-
-### Airtable Base
-
-Collection of tables in Airtable service. You can think that as a database.
-
-### Eleman
-
-Simple flask app to run job listing website. It converts the specific type of Airtable Bases to job listing web sites.
-
-### Docker
-
-It allows users to develop and deploy applications inside virtual environments, called *containers*. With a single image, Docker can boot up an application with all its libraries and dependencies.
+ * **Airtable**: Service that allows it's users to create and manage databases with the familiarity of spreadsheets.
+ * **Airtable Base**: Collection of tables in Airtable service. You can think that as a database.
+ * **Eleman**: Simple flask app to run job listing website. It converts the specific type of Airtable Bases to job listing web sites.
+ **Docker**: It allows users to develop and deploy applications inside virtual environments, called *containers*. With a single image, Docker can boot up an application with all its libraries and dependencies.
 
 In this tutorial, learn how to deploy an Eleman Docker container and start working with the containerized job listing website.
 
@@ -29,4 +18,24 @@ In this tutorial, learn how to deploy an Eleman Docker container and start worki
 
 ## Steps
 
-### Create your 2
+
+### 1. Create a Settings File:
+
+Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_variable) to build up it's configuration. Recommended way of passing these values is creating an environment file with a name something like mysitename.env and passing it to the Docker. There are 4 lines that file must exist.
+
+    SITE_TITLE=Water World         # This is the title of the website. Which appears on the top of the website.
+
+    SITE_DESC=Job Board for Divers # This is the description of the website. Which appears just below the title.
+
+    AIRTABLE_API_KEY=abc           # This is a string called API key, which allows external applications
+                                   # to interact with your databases. Obtaining it will be described at
+                                   # "Getting Airtable API Key" section. 
+
+    AIRTABLE_BASE_ID=def           # This is a unique string that works as an identity of Airtable Base.
+                                   # Obtaining it will be described at "Getting Airtable Base Key" section.
+
+### 2. Get your Airtable API Key
+
+### 3. Clone Airtable Base to Your Workspace
+
+### 4. Get your Airtable Base Id
