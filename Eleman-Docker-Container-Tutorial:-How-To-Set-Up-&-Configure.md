@@ -61,8 +61,12 @@ The API key is being hidden by default for some security reasons. Click inside t
 
 ![](img/duplicate-base-2.png)
 
-**Step 4:** Check if "Eleman Template copy" base appeared on your workspace.
+**Step 4:** Click Duplicate base button in the form.
 
 ![](img/duplicate-base-3.png)
+
+**Step 5:** Check if "Eleman Template copy" base appeared on your workspace.
+
+![](img/duplicate-base-4.png)
 
 ### 4. Get your Airtable Base Id
