@@ -31,7 +31,7 @@ Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_va
 | SITE_TITLE=Water World         | This is the title of the website. Which appears on the top of the website.  |
 | SITE_DESC=Job Board for Divers | This is the description of the website. Which appears just below the title. |
 | AIRTABLE_API_KEY=abc           | This is a string called API key, which allows external applications to interact with your databases. Obtaining it will be described at "Getting Airtable API Key" section. |
-| AIRTABLE_BASE_ID=def           | This is a unique string that works as an identity of Airtable Base. Obtaining it will be described at "Getting Airtable Base Key" section. |
+| AIRTABLE_BASE_ID=abc           | This is a unique string that works as an identity of Airtable Base. Obtaining it will be described at "Getting Airtable Base Key" section. |
 
 ### 2. Get your Airtable API Key
 
