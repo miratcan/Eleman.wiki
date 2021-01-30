@@ -32,20 +32,26 @@ Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_va
 
 ### 2. Get your Airtable API Key
 
-Go to airtable.com and log in.
+**Step 1:** Go to [airtable.com](airtable.com) and log in.
 
 ![](img/api-key-1.png)
 
-Click your avatar on the top right of the screen and click "Account" in the dropdown menu.
+**Step 2:** Click your avatar on the top right of the screen and click "Account" in the dropdown menu.
 
 ![](img/api-key-2.png)
 
-Scroll down the page a little bit, under API section you will find a box filled with dots. (If it is empty click Regenerate Button). 
+**Step 3:** Scroll down the page a little bit, under API section you will find a box filled with dots. (If it is empty click Regenerate Button). 
 
 The API key is being hidden by default for some security reasons, click inside the box to make it appear. Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
 
 ![](img/api-key-3.png)
 
 ### 3. Clone Airtable Base to Your Workspace
+
+Eleman works with Airtable Bases which is cloned from our template.
+
+1. 
+Go to [airtable.com](airtable.com) and log in.
+
 
 ### 4. Get your Airtable Base Id
