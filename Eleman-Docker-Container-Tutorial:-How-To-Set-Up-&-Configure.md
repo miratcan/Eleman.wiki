@@ -69,11 +69,12 @@ The API key is being hidden by default for some security reasons. Click inside t
 
 ![](img/duplicate-base-4.png)
 
-**Step 5:** Click the triangle
+**Step 5:** Click the triangle on the top right of the "Eleman Template copy" base and rename it.
 
 ![](img/duplicate-base-5.png)
+
+It's named "Water World" in our example.
+
 ![](img/duplicate-base-6.png)
-
-
 
 ### 4. Get your Airtable Base Id
