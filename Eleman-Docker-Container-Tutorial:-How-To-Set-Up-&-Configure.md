@@ -32,6 +32,8 @@ Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_va
 
 ### 2. Get your Airtable API Key
 
+![img/api-key-1.png]()
+
 ### 3. Clone Airtable Base to Your Workspace
 
 ### 4. Get your Airtable Base Id
