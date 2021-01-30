@@ -36,15 +36,13 @@ Go to airtable.com and log in.
 
 ![](img/api-key-1.png)
 
-Click your avatar on the top right of the screen and click the Account item in the dropdown menu.
+Click your avatar on the top right of the screen and click "Account" in the dropdown menu.
 
 ![](img/api-key-2.png)
 
 Scroll down the page a little bit, under API section you will find a box filled with dots. (If it is empty click Regenerate Button). 
 
-The API key is being hidden by default for some security reasons, click inside the box to make it appear.
-
-Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
+The API key is being hidden by default for some security reasons, click inside the box to make it appear. Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
 
 ![](img/api-key-3.png)
 
