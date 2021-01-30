@@ -42,7 +42,7 @@ Click your avatar on the top right of the screen and click the Account item in t
 
 Scroll down the page a little bit, under API section you will find a box filled with dots. (If it is empty click Regenerate Button). 
 
-Click that box to make it show your key (It's being hidden by default for security reasons).
+The API key is being hidden by default for some security reasons, click inside the box to make it appear.
 
 Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
 
