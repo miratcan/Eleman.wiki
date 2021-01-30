@@ -46,7 +46,7 @@ Click that box to make it show your key (It's being hidden by default for securi
 
 Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
 
-![](img/api-key-2.png)
+![](img/api-key-3.png)
 
 ### 3. Clone Airtable Base to Your Workspace
 
