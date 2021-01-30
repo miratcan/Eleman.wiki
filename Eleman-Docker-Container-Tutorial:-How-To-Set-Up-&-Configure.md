@@ -23,16 +23,12 @@ In this tutorial, learn how to deploy an Eleman Docker container and start worki
 
 Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_variable) to build up it's configuration. Recommended way of passing these values is creating an environment file with a name something like mysitename.env and passing it to the Docker. There are 4 lines that file must exist.
 
-    SITE_TITLE=Water World         # This is the title of the website. Which appears on the top of the website.
-
-    SITE_DESC=Job Board for Divers # This is the description of the website. Which appears just below the title.
-
-    AIRTABLE_API_KEY=abc           # This is a string called API key, which allows external applications
-                                   # to interact with your databases. Obtaining it will be described at
-                                   # "Getting Airtable API Key" section. 
-
-    AIRTABLE_BASE_ID=def           # This is a unique string that works as an identity of Airtable Base.
-                                   # Obtaining it will be described at "Getting Airtable Base Key" section.
+| Line                           | Description                                                                 |
+| ------------------------------ | --------------------------------------------------------------------------- |
+| SITE_TITLE=Water World         | This is the title of the website. Which appears on the top of the website.  |
+| SITE_DESC=Job Board for Divers | This is the description of the website. Which appears just below the title. |
+| AIRTABLE_API_KEY=abc           | This is a string called API key, which allows external applications to interact with your databases. Obtaining it will be described at "Getting Airtable API Key" section. |
+| AIRTABLE_BASE_ID=def           | This is a unique string that works as an identity of Airtable Base. Obtaining it will be described at "Getting Airtable Base Key" section. |
 
 ### 2. Get your Airtable API Key
 
