@@ -45,9 +45,9 @@ Eleman uses [environment variables](https://en.wikipedia.org/wiki/Environment_va
 
 **Step 3:** Scroll down the page a little bit, under API section you will find a box filled with dots. (If it is empty click Regenerate Button). 
 
-The API key is being hidden by default for some security reasons. Click inside the box to make it appear. Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
-
 ![](img/api-key-3.png)
+
+The API key is being hidden by default for some security reasons. Click inside the box to make it appear. Copy that key and paste it to your environment file as a value of AIRTABLE_API_KEY.
 
 ### 3. Duplicate Airtable Base to Your Workspace
 
@@ -61,7 +61,7 @@ The API key is being hidden by default for some security reasons. Click inside t
 
 ![](img/duplicate-base-2.png)
 
-**Step 4:** Click Duplicate base button in the form.
+**Step 4:** Click "Duplicate base" button in the form.
 
 ![](img/duplicate-base-3.png)
 
@@ -78,3 +78,16 @@ It's named "Water World" in our example.
 ![](img/duplicate-base-6.png)
 
 ### 4. Get your Airtable Base Id
+
+**Step 1:** Go to [airtable.com](airtable.com) and log in.
+
+![](img/api-key-1.png)
+
+**Step 2:** Go to [airtable.com/api/](airtable.com/api/).
+
+![](img/get-base-id-1.png)
+
+
+
+
+
