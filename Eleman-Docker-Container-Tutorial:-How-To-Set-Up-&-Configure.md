@@ -93,6 +93,11 @@ It's named "Water World" in our example.
 
 Your base id is the string that is starting with "app". Copy and paste it to your settings file as a value of "AIRTABLE_BASE_ID".
 
+### Run Eleman via Docker
+
+When your settings file is ready you're ready to run Eleman. Just type the command below:
+
+    docker run -p 80:80 --env-file waterworld.env eleman
 
 
 
