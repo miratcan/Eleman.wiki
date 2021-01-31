@@ -83,9 +83,15 @@ It's named "Water World" in our example.
 
 ![](img/api-key-1.png)
 
-**Step 2:** Go to [airtable.com/api/](airtable.com/api/).
+**Step 2:** Go to [airtable.com/api/](airtable.com/api/) and click your base (Water World in our example).
 
 ![](img/get-base-id-1.png)
+
+**Step 3:** Scroll down a bit and find the line starting with "The ID of this base is".
+
+![](img/get-base-id-2.png)
+
+Your base id is the string that is starting with "app". Copy and paste it to your settings file as a value of "AIRTABLE_BASE_ID".
 
 
 
