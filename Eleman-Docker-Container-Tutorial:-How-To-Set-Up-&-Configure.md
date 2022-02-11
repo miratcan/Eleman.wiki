@@ -53,7 +53,7 @@ The API key is being hidden by default for some security reasons. Click inside t
 
 **Step 1:** Log in to [airtable.com](airtable.com)
 
-**Step 2:** Eleman works with Airtable Bases which is duplicated from our template. [Click here](https://airtable.com/tblHdvnzKB73CZWlT/viw8YuSKs41mpcpbk?blocks=hide) to open that template. 
+**Step 2:** Eleman works with Airtable Bases which is duplicated from our template. [Click here](https://airtable.com/invite/l?inviteId=invcMvLdsMXtKJwql&inviteToken=af79b3f907772b28f5708469fdab1aeabeebb58bec3599a2638829fa9c42981d&utm_source=email) to open that template. 
 
 **Step 3:** Click the title of the base and select a "Duplicate Base" option.
 
